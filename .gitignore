@@ -1,0 +1,4 @@
+.DS_Store
+*.log
+gh_cache*.json
+gh_scores*.json
